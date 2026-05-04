@@ -1,0 +1,39 @@
+{
+  "name": "altdata-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the altdata API (Reddit, App Store reviews, Craigslist, Podcasts)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "altdata-mcp": "src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "reddit",
+    "app-store",
+    "craigslist",
+    "podcast",
+    "claude",
+    "cursor",
+    "anthropic"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/altdata-mcp"
+  },
+  "author": "Ben Goedeke <benjgoedeke@gmail.com>",
+  "homepage": "https://altdata.fly.dev"
+}
